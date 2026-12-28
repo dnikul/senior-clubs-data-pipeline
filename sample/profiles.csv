@@ -1,0 +1,8 @@
+profile_id,url
+P1,http://club.example/oak
+P1,http://club.example/oak
+P2,https://club.example/maple
+P3,https://club.example/maple
+P4,https://club.example/shared
+P7,https://club.example/page?id=7
+P8,https://club.example/page?id=8
