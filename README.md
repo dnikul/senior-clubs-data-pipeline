@@ -11,11 +11,16 @@ The [original project](https://github.com/dnikul/applied-portfolio/blob/main/cas
 Download **Code → Download ZIP**, extract the archive and open a terminal in the folder containing [pipeline.py](pipeline.py).
 
 ```sh
+python search_merge.py
 python pipeline.py
 python -m unittest -v
 ```
 
 On Windows you can use `py -3.12` in place of `python`. Each run replaces two files under `output/`. Open them in a spreadsheet or text editor.
+
+## From search results to a profile
+
+[search_merge.py](search_merge.py) demonstrates the original export layout using fictional search terms, result URLs and page IDs. Run it to see four decisions. Oak resolves to P1. Elm has two candidate pages and needs review. Lake has one candidate but no corresponding profile. Hill has no candidate. The script prints the results and checks all four outcomes without contacting any service.
 
 ## Read the results
 
